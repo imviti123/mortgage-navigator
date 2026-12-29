@@ -8,7 +8,7 @@
 :root{--ink:#172b38;--muted:#60717d;--bg:#f4f6f8;--paper:#fff;--line:#dce4e9;--nav:#132e3b;--teal:#007b77;--light:#e6f5f2;--amber:#8d5b12;--shadow:0 5px 22px #1836450c}*{box-sizing:border-box}body{margin:0;font:15px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg)}button,input,textarea,select{font:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.4}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #48a9a5;outline-offset:2px}button{border:1px solid var(--line);border-radius:9px;background:white;color:var(--ink);padding:10px 14px;font-weight:650;transition:background .15s}button:hover:not(:disabled){background:var(--light);border-color:#80bdb7}.primary{background:var(--teal);color:#fff;border-color:var(--teal)}.primary:hover:not(:disabled){background:#005f5b;color:white}.danger{color:#a33b3b}.ghost{background:transparent}.layout{display:grid;grid-template-columns:230px minmax(0,1fr);min-height:100vh}.sidebar{background:var(--nav);color:white;position:sticky;top:0;height:100vh;display:flex;flex-direction:column;padding:25px 17px;gap:24px}.brand{display:flex;align-items:center;gap:10px}.mark{background:#a8e3ce;color:var(--nav);width:38px;height:38px;border-radius:11px;display:grid;place-items:center;font-weight:900;font-size:21px}.brand strong{font-size:16px;line-height:1.15;display:block}.brand small{color:#a5c2c9;font-size:11px}.side-label{color:#98b4bc;font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;margin:0 10px 8px}.nav{display:grid;gap:5px}.nav button{color:#c7dce1;background:transparent;border:0;text-align:left;font-size:14px;font-weight:550;display:flex;gap:11px;align-items:center;padding:12px}.nav button:hover,.nav button.active{color:#fff;background:#2a4652}.nav button.active{box-shadow:inset 3px 0 #8ce0c8}.nav .symbol{font-size:17px;width:22px;text-align:center}.sidefoot{margin-top:auto;border-top:1px solid #38525e;padding:15px 5px 0;color:#afc7cd;font-size:12px}.main{min-width:0}.top{height:70px;background:white;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 30px;gap:12px;position:sticky;top:0;z-index:4}.top strong{font-size:15px}.top small{display:block;color:var(--muted)}.status{display:inline-flex;align-items:center;gap:7px;color:#227465;font-size:12px;font-weight:700;white-space:nowrap}.status:before{content:"";width:8px;height:8px;border-radius:50%;background:#2da68a}.content{max-width:1500px;margin:auto;padding:26px 30px 40px}.pagehead{display:flex;align-items:start;justify-content:space-between;gap:15px;margin-bottom:20px}.pagehead h1{margin:0;font-size:27px;letter-spacing:-.035em;line-height:1.2}.sub{color:var(--muted);font-size:14px;margin:5px 0 0}.toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.callgrid{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(290px,1fr);gap:20px;align-items:start}.card{background:var(--paper);border:1px solid var(--line);border-radius:13px;box-shadow:var(--shadow);padding:20px;min-width:0}.card h2{font-size:17px;margin:0 0 13px;letter-spacing:-.02em}.card h3{font-size:15px;margin:0 0 8px}.callmain{display:grid;gap:15px}.sidecards{display:grid;gap:14px}.sectionline{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}.tag{display:inline-flex;align-items:center;border-radius:5px;background:var(--light);color:#006861;font-size:11px;font-weight:800;padding:5px 9px;text-transform:uppercase;letter-spacing:.06em}.count{font-size:12px;color:var(--muted)}.steps{display:flex;gap:4px;margin:0 0 21px;flex-wrap:wrap}.step{font-size:10px;font-weight:650;background:#eef1f3;color:#74838c;padding:5px 7px;border-radius:5px}.step.done{background:var(--light);color:#247668}.step.now{background:var(--teal);color:white}.read{background:#f2f8f7;border:1px solid #d5ebe7;border-left:4px solid var(--teal);border-radius:9px;padding:20px 22px;margin-bottom:19px}.read .eyebrow,.eyebrow{font-size:11px;color:#367c75;letter-spacing:.08em;font-weight:800;text-transform:uppercase}.read p{font-size:22px;font-weight:620;line-height:1.42;letter-spacing:-.025em;margin:9px 0 0;white-space:pre-wrap}.hint{font-size:13px;color:var(--muted);margin:0 0 13px}.field{margin:13px 0}.field label{display:block;font-size:12px;font-weight:700;margin-bottom:6px;color:#526673}input,textarea,select{width:100%;background:white;border:1px solid #cdd8df;border-radius:8px;padding:10px 12px;color:var(--ink);min-width:0}textarea{resize:vertical;min-height:78px}.choices{display:grid;gap:8px;margin:8px 0}.choice{text-align:left;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 14px}.choice span:last-child{color:#6f8790;font-size:18px}.choice:hover span:last-child{color:var(--teal)}.controls{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:14px;margin-top:18px;gap:8px;flex-wrap:wrap}.small{font-size:12px;padding:7px 10px}.warn{border:1px solid #efdfbf;background:#fff9ee;color:#785316;padding:11px 13px;border-radius:8px;font-size:12px}.warn strong{display:block;margin-bottom:4px}.summary-list{max-height:350px;overflow:auto;margin:0;display:grid;gap:0}.summary-item{padding:9px 0;border-bottom:1px solid #edf0f2;overflow-wrap:anywhere}.summary-item:last-child{border:0}.summary-item small{color:var(--muted);display:block}.summary-item span{font-size:13px;font-weight:620;white-space:pre-wrap}.muted{color:var(--muted)}.empty{font-size:13px;color:var(--muted);padding:10px 0 3px}.mini-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.mini-grid button{text-align:left;font-size:12px;font-weight:650;padding:10px}.chips{display:flex;gap:7px;flex-wrap:wrap}.chip{font-size:12px;font-weight:650;background:#f0f3f5;border-radius:7px;padding:6px 9px}.chip.active{background:var(--light);border-color:#8fc7bf;color:#006861}.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}.scripttext{white-space:pre-wrap;line-height:1.7;font-size:15px;margin:15px 0;overflow-wrap:anywhere}.notice{padding:12px;border-radius:8px;background:var(--light);color:#275e5b;font-size:13px;margin:12px 0}.tablewrap{overflow:auto}table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:left;border-bottom:1px solid var(--line);padding:11px 8px;vertical-align:top}th{font-size:12px;color:var(--muted)}.stack{display:grid;gap:15px}.lesson h3{margin-top:18px}.lesson p{margin:5px 0 11px}.lesson ul{padding-left:20px}.modal{position:fixed;inset:0;background:#102d3e88;display:none;z-index:20;align-items:center;justify-content:center;padding:16px}.modal.open{display:flex}.dialog{background:white;border-radius:14px;max-width:610px;width:100%;max-height:90vh;overflow:auto;padding:23px;box-shadow:0 18px 60px #0003}.dialog header{display:flex;align-items:center;justify-content:space-between;gap:10px}.dialog h2{margin:0;font-size:20px}.toast{position:fixed;right:20px;bottom:20px;background:var(--nav);color:white;padding:12px 18px;border-radius:9px;z-index:30;opacity:0;pointer-events:none;transition:opacity .15s}.toast.show{opacity:1}.quizopt.selected{border-color:var(--teal);background:var(--light)}.quizopt.correct{border-color:#2da68a;background:#e6f5e9}.quizopt.incorrect{border-color:#d07a7a;background:#fff0f0}.progress{height:6px;border-radius:10px;background:#e5ecee;overflow:hidden}.progress div{height:100%;background:var(--teal)}.wrap{overflow-wrap:anywhere}.right{margin-left:auto}.skip{color:var(--muted)}.callbody{min-height:310px}.read.compact p{font-size:17px}.sectiontitle{margin:0 0 12px;font-size:17px}.desktop-hide{display:none}@media(max-width:1100px){.layout{grid-template-columns:185px 1fr}.content{padding:20px}.sidebar{padding:20px 10px}.callgrid{grid-template-columns:minmax(0,1fr) 280px;gap:12px}.card{padding:16px}.read p{font-size:20px}.top{padding:0 20px}}@media(max-width:820px){.layout{display:block}.sidebar{height:auto;position:static;padding:12px;gap:10px}.nav{display:flex;overflow:auto;gap:4px}.nav button{white-space:nowrap;padding:8px}.side-label,.sidefoot{display:none}.top{position:static;height:auto;padding:12px 16px}.callgrid,.two{grid-template-columns:1fr}.content{padding:16px}.pagehead{flex-wrap:wrap}.read p{font-size:19px}.card{padding:16px}.top small{font-size:11px}.top .status{font-size:11px}.brand{padding-left:5px}}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
-<body><div class="layout"><aside class="sidebar"><div class="brand"><div class="mark">N</div><div><strong>Mortgage<br>Navigator</strong><small>Loan assistant · V1.0</small></div></div><div><div class="side-label">Workspace</div><nav class="nav" id="nav"><button data-page="live" class="active"><span class="symbol">◉</span> Live call</button><button data-page="follow"><span class="symbol">↗</span> Follow-up</button><button data-page="train"><span class="symbol">◇</span> Training</button><button data-page="guide"><span class="symbol">≡</span> Reference & changes</button></nav></div><div class="sidefoot"><strong>DSCR campaign</strong><br>David · Loan Officer Assistant<br>Warren Walborn · Executive LO<br><br>Offline workspace<br>Notes clear on reload.</div></aside><main class="main"><header class="top"><div><strong>Loan Factory · DSCR</strong><small>Lead conversion workspace</small></div><div class="status">Session only · Offline</div></header><div class="content" id="app"></div></main></div><div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="dialog"><header><h2 id="modalTitle">Quick response</h2><button class="small" id="closeModal" aria-label="Close dialog">✕</button></header><div id="modalBody"></div></div></div><div id="toast" class="toast" role="status"></div>
+<body><div class="layout"><aside class="sidebar"><div class="brand"><div class="mark">N</div><div><strong>Mortgage<br>Navigator</strong><small>Loan assistant · V2.0 Simple</small></div></div><div><div class="side-label">Workspace</div><nav class="nav" id="nav"><button data-page="live" class="active"><span class="symbol">◉</span> Live call</button><button data-page="follow"><span class="symbol">↗</span> Follow-up</button><button data-page="train"><span class="symbol">◇</span> Training</button><button data-page="guide"><span class="symbol">≡</span> Reference & changes</button></nav></div><div class="sidefoot"><strong>DSCR campaign</strong><br>David · Loan Officer Assistant<br>Warren Walborn · Executive LO<br><br>Offline workspace<br>Notes clear on reload.</div></aside><main class="main"><header class="top"><div><strong>Loan Factory · DSCR</strong><small>Lead conversion workspace</small></div><div class="status">Session only · Offline</div></header><div class="content" id="app"></div></main></div><div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="dialog"><header><h2 id="modalTitle">Quick response</h2><button class="small" id="closeModal" aria-label="Close dialog">✕</button></header><div id="modalBody"></div></div></div><div id="toast" class="toast" role="status"></div>
 <script>
 "use strict";
 const LINK="https://www.lowermymortgage.info/apply", PHONE="321-306-6030";
@@ -111,12 +111,12 @@ finish("wrong","Wrong number","Thank you for letting me know. I'll update our re
 finish("permission","Contact permission unclear","No problem. Thank you for your time.","Permission unclear — review");
 finish("noAnswer","No answer","Choose the appropriate approved contact attempt in Follow-up. Mark voicemail and SMS only after completing them through your approved channel.","No answer");
 const follow=[
-["Initial follow-up","Hi [Client Name], this is David, the Loan Officer Assistant to Warren Walborn with Loan Factory.\n\nI’m following up regarding your inquiry about DSCR investment property financing. I’d like to learn a little more about the property you’re looking to finance and what you’re hoping to accomplish so we can help connect you with Warren to review your options.\n\nPlease give me a call back at 321-306-6030 when you have a moment. Again, this is David with Loan Factory. I look forward to speaking with you. Have a great day!","Hi [Client Name], this is David, reaching out on behalf of Warren Walborn.\n\nI’m following up regarding your inquiry about DSCR investment property financing. I wanted to personally reach out to learn a little more about the property you’re looking to finance and what you’re hoping to accomplish.\n\nWarren works with more than 230 wholesale lenders, giving him access to a wide range of DSCR loan programs and investment property financing options to review based on the property and your financing needs.\n\nWhenever you have a moment, feel free to call me at 321-306-6030 or reply to this message. I’d be happy to gather a few details and help get you connected with Warren for a more detailed review.\n\nThank you, and I look forward to speaking with you!\n\nBest,\nAlex"],
+["Initial follow-up","Hi [Client Name], this is David, the Loan Officer Assistant to Warren Walborn with Loan Factory.\n\nI’m following up regarding your inquiry about DSCR investment property financing. I’d like to learn a little more about the property you’re looking to finance and what you’re hoping to accomplish so we can help connect you with Warren to review your options.\n\nPlease give me a call back at 321-306-6030 when you have a moment. Again, this is David with Loan Factory. I look forward to speaking with you. Have a great day!","Hi [Client Name], this is David, reaching out on behalf of Warren Walborn.\n\nI’m following up regarding your inquiry about DSCR investment property financing. I wanted to personally reach out to learn a little more about the property you’re looking to finance and what you’re hoping to accomplish.\n\nWarren works with more than 230 wholesale lenders, giving him access to a wide range of DSCR loan programs and investment property financing options to review based on the property and your financing needs.\n\nWhenever you have a moment, feel free to call me at 321-306-6030 or reply to this message. I’d be happy to gather a few details and help get you connected with Warren for a more detailed review.\n\nThank you, and I look forward to speaking with you!\n\nBest,\nDavid"],
 ["Second follow-up","Hi [Client Name], this is David with Loan Factory, calling on behalf of Warren Walborn.\n\nI’m following up on your recent inquiry about DSCR investment property financing. I wanted to see if you’re still interested in financing the property and if we can help answer any questions you may have.\n\nPlease give me a call at 321-306-6030 when you have a moment. Again, this is David with Loan Factory. I look forward to speaking with you.","Hi [Client Name], this is David reaching out on behalf of Warren Walborn, following up on your DSCR financing inquiry.\n\nI just wanted to check whether you’re still interested in financing your investment property. If so, I’d be happy to gather a few details about the property and help connect you with Warren to review your options.\n\nYou can call me at 321-306-6030 or simply reply to this message whenever you have a chance."],
 ["Third follow-up","Hi [Client Name], this is David with Loan Factory, calling on behalf of Warren Walborn.\n\nI’m just checking back in regarding your DSCR financing inquiry. If you’re still looking to finance an investment property, we’d be happy to help you with the next steps.\n\nYou can reach me at 321-306-6030 whenever you have a moment. Again, this is David with Loan Factory. Have a great day.","Hi [Client Name], this is David, reaching out on behalf of Warren Walborn.\n\nJust checking back in regarding your DSCR financing inquiry.\n\nIf you’re still interested in financing your investment property, feel free to call me at 321-306-6030 or reply here. I’d be happy to gather the basic details and help get you connected with Warren."],
 ["Final follow-up","Hi [Client Name], this is David with Loan Factory, calling on behalf of Warren Walborn.\n\nI wanted to make one final follow-up regarding your DSCR investment property financing inquiry. If you’re still interested in exploring your financing options, please feel free to reach out whenever you’re ready.\n\nYou can reach me at 321-306-6030. Again, this is David with Loan Factory. Thank you, and have a great day.","Hi [Client Name], this is David, reaching out on behalf of Warren Walborn.\n\nI wanted to make one final follow-up regarding your DSCR financing inquiry.\n\nIf you’re still interested in financing your investment property, feel free to reach out whenever you’re ready. You can call me at 321-306-6030 or reply to this message, and I’ll be happy to help you connect with Warren.\n\nThank you, and have a great day!"],
-["Short missed-call alternative","Hi [Client Name], this is David, the Loan Officer Assistant to Warren Walborn.\n\nI’m following up regarding your inquiry about DSCR investment property financing. I’d like to learn a little more about the property you’re looking to finance and help get you connected with Warren to review your options.\n\nPlease give me a call back at 321-306-6030 when you have a moment. Again, this is David with Loan Factory. I look forward to speaking with you. Have a great day!","Hi [Client Name]! This is David reaching out on behalf of Warren Walborn.\n\nI just tried giving you a quick call regarding your DSCR investment property financing inquiry. Whenever you have a moment, feel free to reply here or call us at (321) 306-6030.\n\nWe'd be happy to learn more about the property you're considering and help you with the next steps.\n\nBest,\nAlex"],
-["Lender network alternative","Hi [Client Name], this is David, the Loan Officer Assistant to Warren Walborn with Loan Factory.\n\nI’m following up on your inquiry about DSCR investment property financing. Loan Factory works with over 230 wholesale lenders, giving Warren access to a wide range of financing options to review based on your property and goals.\n\nPlease give me a call back at 321-306-6030 when you have a moment. Again, this is David with Loan Factory. I look forward to speaking with you. Have a great day!","Hi [Client Name], this is David from Loan Factory, reaching out on behalf of Warren Walborn regarding your DSCR investment property financing inquiry. We work with 230+ wholesale lenders, giving Warren a range of options to review based on your needs.\n\nFeel free to call or text me at 321-306-6030 so we can discuss the next steps. Thank you!\n\nBest,\nAlex"]
+["Short missed-call alternative","Hi [Client Name], this is David, the Loan Officer Assistant to Warren Walborn.\n\nI’m following up regarding your inquiry about DSCR investment property financing. I’d like to learn a little more about the property you’re looking to finance and help get you connected with Warren to review your options.\n\nPlease give me a call back at 321-306-6030 when you have a moment. Again, this is David with Loan Factory. I look forward to speaking with you. Have a great day!","Hi [Client Name]! This is David reaching out on behalf of Warren Walborn.\n\nI just tried giving you a quick call regarding your DSCR investment property financing inquiry. Whenever you have a moment, feel free to reply here or call us at (321) 306-6030.\n\nWe'd be happy to learn more about the property you're considering and help you with the next steps.\n\nBest,\nDavid"],
+["Lender network alternative","Hi [Client Name], this is David, the Loan Officer Assistant to Warren Walborn with Loan Factory.\n\nI’m following up on your inquiry about DSCR investment property financing. Loan Factory works with over 230 wholesale lenders, giving Warren access to a wide range of financing options to review based on your property and goals.\n\nPlease give me a call back at 321-306-6030 when you have a moment. Again, this is David with Loan Factory. I look forward to speaking with you. Have a great day!","Hi [Client Name], this is David from Loan Factory, reaching out on behalf of Warren Walborn regarding your DSCR investment property financing inquiry. We work with 230+ wholesale lenders, giving Warren a range of options to review based on your needs.\n\nFeel free to call or text me at 321-306-6030 so we can discuss the next steps. Thank you!\n\nBest,\nDavid"]
 ];
 const objections=[
 ["Rates / program details","For those details, I'll need to connect you with our Executive Loan Officer, Warren Walborn. I want to make sure you receive accurate information.","Resume your current question. Do not quote or compare rates."],
@@ -216,5 +216,1222 @@ case "choose":choose(i);break;case "back":back();break;case "skip":skip();break;
 }});
 document.addEventListener("input",e=>{if(e.target.id==="draft")state.draft=e.target.value;if(e.target.id==="customerName"||e.target.id==="followName"){state.name=e.target.value;if($("readText"))$("readText").textContent=personalize(current().q);if($("followScript"))$("followScript").textContent=personalize(follow[state.followIndex][state.followMethod]);}if(e.target.id==="sessionNotes")state.notes=e.target.value;});
 $("closeModal").addEventListener("click",closeModal);$("modal").addEventListener("click",e=>{if(e.target===$("modal"))closeModal();});document.addEventListener("keydown",e=>{if(e.key==="Escape")closeModal();if(e.key==="Tab"&&$("modal").classList.contains("open")){let fs=[...$("modal").querySelectorAll("button:not(:disabled),textarea:not(:disabled)")];if(e.shiftKey&&document.activeElement===fs[0]){e.preventDefault();fs.at(-1).focus()}else if(!e.shiftKey&&document.activeElement===fs.at(-1)){e.preventDefault();fs[0].focus()}}});
+
+;(()=>{
+"use strict";
+
+const oldRender=render;
+const oldNew=newCall;
+const oldGuide=guide;
+
+const A=()=>state.simpleAnswers??={};
+const DONE="Already answered verbally";
+const LATER="Deferred";
+
+// =============================================
+// EXACT BASE SCRIPT QUESTIONNAIRE
+// =============================================
+
+const Q={};
+
+const add=(id,group,label,q,opts)=>
+    Q[id]={id,group,label,q,opts};
+
+// SECTION 2 - LOAN PURPOSE
+
+add("purpose",2,"Loan purpose",
+    "Are you looking to purchase or refinance an investment property?",
+    ["Purchase","Refinance"]);
+
+// PURCHASE
+
+add("found",2,"Property found",
+    "Have you already found a property?",
+    ["Yes","No"]);
+
+add("buyAddress",2,"Property address",
+    "What is the property address?");
+
+add("location",2,"Target area",
+    "What area are you looking to purchase in?");
+
+add("price",2,"Purchase price / budget",
+    "What is the purchase price or estimated budget?");
+
+add("down",2,"Down payment",
+    "How much are you planning to put down (amount or percentage)?");
+
+add("buyLoan",2,"Loan amount",
+    "What loan amount are you looking for?");
+
+add("expected",2,"Expected monthly rent",
+    "What is the expected monthly rental income?");
+
+add("reserves",2,"Liquid cash / reserves",
+    "How much liquid cash or reserves do you have available?");
+
+// REFINANCE
+
+add("refAddress",2,"Property address",
+    "What is the property address?");
+
+add("value",2,"Market value",
+    "What is the estimated current market value?");
+
+add("balance",2,"Mortgage balance",
+    "What is the current mortgage balance?");
+
+add("refi",2,"Refinance type",
+    "Are you looking for a rate-and-term or cash-out refinance?",
+    ["Rate and Term","Cash Out"]);
+
+add("goal",2,"Refinance objective",
+    "What are you hoping to accomplish with the refinance?");
+
+add("cash",2,"Cash out",
+    "How much cash are you looking to take out?");
+
+add("current",2,"Current monthly rent",
+    "What is the current monthly rental income?");
+
+add("refLoan",2,"Loan amount / LTV",
+    "What is your preferred loan amount or LTV percentage?");
+
+// SECTION 3 - PROPERTY INFORMATION
+
+add("type",3,"Property type",
+    "What type of property is it? (Single-family, condo, townhome, or 2-to-4-unit)",
+    ["Single-family","Condo","Townhome","2-to-4-unit"]);
+
+add("investment",3,"Investment only",
+    "Will this be strictly an investment property with no personal or family occupancy?",
+    ["Yes","No"]);
+
+add("strategy",3,"Rental type",
+    "Will this be a long-term or short-term rental?",
+    ["Long-term","Short-term"]);
+
+add("rented",3,"Currently rented",
+    "Is the property currently rented?",
+    ["Yes","No"]);
+
+add("lease",3,"Existing lease",
+    "Is there an existing lease?",
+    ["Yes","No"]);
+
+add("tax",3,"Annual property taxes",
+    "What are the approximate annual property taxes?");
+
+add("insurance",3,"Annual insurance",
+    "What is the approximate annual insurance premium?");
+
+add("hoa",3,"HOA",
+    "Is there an HOA?",
+    ["Yes","No"]);
+
+add("hoaFee",3,"HOA fee",
+    "How much is the monthly or annual fee?");
+
+// SECTION 4 - BORROWER PROFILE
+
+add("credit",4,"Credit score",
+    "What is your approximate credit score?");
+
+add("history",4,"Credit history",
+    "Have you had any bankruptcies, foreclosures, or recent mortgage late payments?");
+
+add("experience",4,"Investment properties",
+    "How many investment properties do you currently own or manage?");
+
+add("ownership",4,"Ownership",
+    "Will the property be held under your personal name or an LLC?",
+    ["Personal name","LLC"]);
+
+// SECTION 5 - FINANCING PREFERENCES
+
+add("hold",5,"Hold period",
+    "How long are you planning to keep the property? (1 year, 3 years, or 5+ years)");
+
+add("ppp",5,"Prepayment preferences",
+    "Do you have any preferences regarding prepayment penalties?");
+
+add("payment",5,"Payment structure",
+    "Do you have a preferred payment structure?");
+
+add("pricing",5,"Rate / upfront fee preferences",
+    "Do you have any preferences regarding interest rates or upfront fees that you'd like Warren to review?");
+
+// SECTION 6 - APPLICATION STATUS
+
+add("application",6,"Questionnaire link status","",
+    ["Link sent","Already completed"]);
+
+// SECTION 7 - CLIENT AVAILABILITY
+
+add("availability",7,"Client availability",
+    "Warren would be happy to connect with you and discuss your options. May I ask what days or times you're usually available for a call?");
+
+// =============================================
+// APPROVED SPIELS
+// =============================================
+
+const open=
+    "Hello, [Client Name]! This is David, Loan Officer Assistant to Warren Walborn here at Loan Factory.\n\n"+
+    "You recently responded to our Facebook ad regarding mortgage financing, and I'm following up on your inquiry. How can we help you today?";
+
+const transition=
+    "I just have a few quick questions so Warren can better understand your situation before speaking with you.";
+
+const application=
+    "Thank you for sharing that information, [Client Name]. The next step is a quick five-minute online questionnaire. I'll send the link to your phone so Warren can review your information.";
+
+const available=
+    "Perfect! I'll share your availability with Warren so he can reach out to you directly.";
+
+const closing=
+    "Please keep an eye out for the questionnaire link and complete it whenever you have a moment. Thank you for your time, and have a wonderful day!";
+
+const rate=
+    "For those details, I'll need to connect you with our Executive Loan Officer, Warren Walborn.";
+
+const replies=[
+    [
+        "Rates / specific loan programs",
+        rate
+    ],
+    [
+        "Closing timelines",
+        "Closing time depends on the loan program, appraisal, documentation, and title requirements. Warren can provide a clearer timeline once he reviews your file."
+    ],
+    [
+        "Eligibility, fees or loan requirements",
+        "Warren will be able to discuss those details with you after reviewing your information."
+    ]
+];
+
+// =============================================
+// CONDITIONAL QUESTIONNAIRE
+// =============================================
+
+function sections(a){
+
+    const p=["purpose"];
+    const v=["type","investment","strategy"];
+
+    // PURCHASE
+
+    if(a.purpose==="Purchase"){
+
+        p.push("found");
+
+        if(a.found==="Yes"){
+            p.push("buyAddress");
+        }
+
+        if(a.found==="No"){
+            p.push("location");
+        }
+
+        p.push(
+            "price",
+            "down",
+            "buyLoan",
+            "expected",
+            "reserves"
+        );
+    }
+
+    // REFINANCE
+
+    if(a.purpose==="Refinance"){
+
+        p.push(
+            "refAddress",
+            "value",
+            "balance",
+            "refi"
+        );
+
+        if(a.refi==="Rate and Term"){
+            p.push("goal");
+        }
+
+        if(a.refi==="Cash Out"){
+            p.push("cash");
+        }
+
+        if(a.rented!=="No"){
+            p.push("current");
+        }
+
+        p.push("refLoan");
+    }
+
+    // PROPERTY INFORMATION
+
+    // Suppress property-specific existing expenses
+    // when the purchaser has not found a property.
+
+    if(!(a.purpose==="Purchase"&&a.found==="No")){
+
+        v.push("rented");
+
+        if(a.rented==="Yes"){
+
+            // Avoid repeating current rental income.
+
+            if(!p.includes("current")){
+                v.push("current");
+            }
+
+            v.push("lease");
+        }
+
+        if(a.rented==="No"){
+
+            // Avoid repeating expected rental income.
+
+            if(!p.includes("expected")){
+                v.push("expected");
+            }
+        }
+
+        v.push(
+            "tax",
+            "insurance",
+            "hoa"
+        );
+
+        if(a.hoa==="Yes"){
+            v.push("hoaFee");
+        }
+    }
+
+    return [
+        [2,"Loan purpose",p],
+        [3,"Property information",v],
+        [
+            4,"Borrower profile",
+            ["credit","history","experience","ownership"]
+        ],
+        [
+            5,"Financing preferences",
+            ["hold","ppp","payment","pricing"]
+        ],
+        [6,"Application & transition",["application"]],
+        [7,"Client availability",["availability"]]
+    ];
+}
+
+const active=a=>sections(a).flatMap(s=>s[2]);
+
+const done=x=>!!x&&x!==LATER;
+
+const next=a=>active(a).find(k=>!a[k]);
+
+const question=(k,a,g)=>
+    k==="current"&&g===3
+        ?"What is the monthly rent?"
+        :k==="expected"&&g===3
+            ?"What is the expected monthly market rent?"
+            :Q[k].q;
+
+const choices=(k,a)=>Q[k].opts||null;
+
+// =============================================
+// ANSWER MANAGEMENT
+// =============================================
+
+function set(k,value){
+
+    const a=A();
+
+    if(!Q[k]){
+        return false;
+    }
+
+    // Avoid carrying an old property's answers
+    // into a different loan purpose.
+
+    if(
+        k==="purpose"&&
+        ["Purchase","Refinance"].includes(a.purpose)&&
+        value!==a.purpose
+    ){
+
+        if(!confirm(
+            "Changing loan purpose clears the previous property's answers. Keep borrower profile and availability?"
+        )){
+            return false;
+        }
+
+        for(const id of Object.keys(Q)){
+
+            if(
+                [2,3,5].includes(Q[id].group)&&
+                id!=="purpose"
+            ){
+                delete a[id];
+            }
+        }
+    }
+
+    // Clear known-property details when the
+    // purchaser is now looking for another property.
+
+    if(
+        k==="found"&&
+        a.found==="Yes"&&
+        value==="No"
+    ){
+
+        for(const id of [
+            "buyAddress",
+            "rented",
+            "current",
+            "lease",
+            "tax",
+            "insurance",
+            "hoa",
+            "hoaFee"
+        ]){
+            delete a[id];
+        }
+    }
+
+    if(value){
+        a[k]=value;
+    }else{
+        delete a[k];
+    }
+
+    return true;
+}
+
+// =============================================
+// INTERFACE COMPONENTS
+// =============================================
+
+const text=s=>esc(personalize(s));
+
+const button=(label,action,extra="")=>
+    '<button '+extra+' data-simple="'+action+'">'+
+    esc(label)+
+    '</button>';
+
+const script=s=>
+    '<div class="read simple-read">'+
+        '<div class="eyebrow">Read to customer</div>'+
+        '<p data-personal="'+esc(s)+'">'+text(s)+'</p>'+
+    '</div>';
+
+const guards=
+    '<div class="warn">'+
+    '<strong>LOA restrictions</strong>'+
+    '<ul>'+
+        '<li>DO NOT quote or discuss interest rates.</li>'+
+        '<li>DO NOT discuss specific loan program terms.</li>'+
+        '<li>DO NOT guarantee loan approval or closing timelines.</li>'+
+        '<li>DO NOT recommend specific financing structures.</li>'+
+        '<li>Refer all technical financing questions to Warren.</li>'+
+        '<li>Obtain client availability only. No specific appointment is required.</li>'+
+    '</ul>'+
+    '</div>';
+
+const quick=
+    '<div class="toolbar simple-quick">'+
+    replies.map((r,i)=>
+        button(r[0],"reply"+i,'class="small"')
+    ).join("")+
+    '</div>';
+
+// =============================================
+// INDIVIDUAL QUESTION FIELD
+// =============================================
+
+function row(k,g,a){
+
+    const q=Q[k];
+    const x=a[k]||"";
+    const opts=choices(k,a);
+    const covered=x===DONE||x===LATER;
+
+    const control=opts
+
+        ?'<select data-svalue="'+k+'" id="sf-'+k+'">'+
+            '<option value="">Select answer</option>'+
+            opts.concat(LATER).map(o=>
+                '<option '+(x===o?'selected':'')+'>'+
+                esc(o)+
+                '</option>'
+            ).join("")+
+         '</select>'
+
+        :'<input data-svalue="'+k+'" id="sf-'+k+'" autocomplete="off" placeholder="Customer answer" value="'+
+            esc(covered?"":x)+'">';
+
+    return '<div class="simple-row" id="sr-'+k+'">'+
+
+        '<label for="sf-'+k+'">'+
+            '<span class="sq-state" id="ss-'+k+'"></span>'+
+            text(question(k,a,g)||"Questionnaire link status")+
+        '</label>'+
+
+        control+
+
+        (
+            !opts
+            ?'<div class="toolbar sq-actions">'+
+
+                button(
+                    "Already answered",
+                    "covered",
+                    'class="small" data-key="'+k+'"'
+                )+
+
+                button(
+                    "Defer",
+                    "defer",
+                    'class="small" data-key="'+k+'"'
+                )+
+
+                button(
+                    "Clear",
+                    "clear",
+                    'class="small" data-key="'+k+'"'
+                )+
+
+              '</div>'
+            :''
+        )+
+
+    '</div>';
+}
+
+// =============================================
+// FULL QUESTIONNAIRE DASHBOARD
+// =============================================
+
+function questionnaire(){
+
+    const a=A();
+
+    return head(
+        "DSCR loan call flow",
+        "David | Executive Loan Officer: Warren Walborn",
+        '<div class="toolbar">'+
+        '<button data-action="summary">Copy / view summary</button>'+
+        '<button data-action="new">New call</button>'+
+        '</div>'
+    )+
+
+    '<div class="simple-wrap">'+
+
+        '<div class="card">'+
+            '<label for="customerName">Customer name</label>'+
+            '<input id="customerName" autocomplete="off" value="'+
+                esc(state.name)+'">'+
+
+            '<details>'+
+                '<summary>1. Opening spiel</summary>'+
+                script(open)+
+                '<p class="hint">Listen and acknowledge.</p>'+
+                script(transition)+
+            '</details>'+
+        '</div>'+
+
+        '<div class="card simple-progress">'+
+
+            '<div class="sectionline">'+
+                '<strong id="sp-count"></strong>'+
+
+                button(
+                    "Next unanswered",
+                    "next",
+                    'class="primary small" id="sp-next"'
+                )+
+            '</div>'+
+
+            '<div class="progress">'+
+                '<div id="sp-bar"></div>'+
+            '</div>'+
+
+            '<div class="hint" id="sp-label"></div>'+
+
+            quick+
+
+        '</div>'+
+
+        sections(a).map(([g,title,ids])=>
+
+            '<section class="card simple-section">'+
+
+                '<h2>'+g+'. '+esc(title)+'</h2>'+
+
+                (
+                    g===5
+                    ?'<p class="hint">Record preferences only. Do not discuss or recommend specific loan terms.</p>'
+                    :''
+                )+
+
+                (
+                    g===6
+
+                    ?script(application)+
+                        '<div class="notice">'+
+                            esc(LINK)+
+                            ' <button data-action="copyLink" class="small">Copy link</button>'+
+                            '<p class="hint">Use the script and send only through your authorized channel with consent. Mark sent only after sending.</p>'+
+                        '</div>'
+
+                    :''
+                )+
+
+                ids.map(k=>row(k,g,a)).join("")+
+
+                (
+                    g===7
+
+                    ?script(available)+
+                     '<p class="hint">Use after the customer provides availability.</p>'
+
+                    :''
+                )+
+
+            '</section>'
+
+        ).join("")+
+
+        '<section class="card">'+
+
+            '<h2>8. Closing spiel</h2>'+
+
+            script(closing)+
+
+            '<p class="hint">Use the questionnaire reminder only if the link has been sent. Otherwise use the final sentence.</p>'+
+
+            '<label for="sessionNotes">Optional notes</label>'+
+
+            '<textarea id="sessionNotes" autocomplete="off" placeholder="Authorized notes only">'+
+                esc(state.notes)+
+            '</textarea>'+
+
+            '<div class="toolbar" style="margin-top:12px">'+
+
+                '<button data-action="summary">Review / copy summary</button>'+
+
+                button(
+                    "Finish call",
+                    "finish",
+                    'class="primary"'
+                )+
+
+            '</div>'+
+
+        '</section>'+
+
+        '<section class="card">'+
+
+            '<h2>Call disposition</h2>'+
+
+            '<div class="toolbar">'+
+
+                [
+                    ["No answer","noAnswer"],
+                    ["Callback requested","callbackDone"],
+                    ["Not interested","decline"],
+                    ["Wrong number","wrong"],
+                    ["Permission unclear","permission"],
+                    ["Do not contact","dnc"]
+                ].map(([l,v])=>
+
+                    button(
+                        l,
+                        "end",
+                        'data-end="'+v+'" class="small"'
+                    )
+
+                ).join("")+
+
+            '</div>'+
+
+        '</section>'+
+
+        guards+
+
+    '</div>';
+}
+
+// =============================================
+// LIVE CALL SCREENS
+// =============================================
+
+live=()=>{
+
+    if(state.id==="discovery"){
+        return questionnaire();
+    }
+
+    if(state.id==="start"){
+
+        return head(
+            "DSCR loan call flow",
+            "David | Executive Loan Officer: Warren Walborn",
+            '<button data-action="new">New call</button>'
+        )+
+
+        '<div class="simple-wrap">'+
+            '<div class="card">'+
+
+                '<h2>Call outcome</h2>'+
+
+                '<div class="choices">'+
+
+                    button("Customer answered","open",'class="primary"')+
+                    button("No answer / voicemail","end",'data-end="noAnswer"')+
+                    button("Wrong number","end",'data-end="wrong"')+
+                    button("Do not contact","end",'data-end="dnc"')+
+
+                '</div>'+
+
+            '</div>'+
+
+            guards+
+
+        '</div>';
+    }
+
+    if(state.id==="opening"){
+
+        return head(
+            "DSCR loan call flow",
+            "David | Executive Loan Officer: Warren Walborn",
+            '<button data-action="new">New call</button>'
+        )+
+
+        '<div class="simple-wrap"><div class="card">'+
+
+            '<label for="customerName">Customer name</label>'+
+
+            '<input id="customerName" autocomplete="off" value="'+
+                esc(state.name)+'">'+
+
+            '<h2>1. Opening spiel</h2>'+
+
+            '<div id="simple-opening">'+script(open)+'</div>'+
+
+            '<p class="hint">Listen and acknowledge.</p>'+
+
+            script(transition)+
+
+            '<div class="toolbar">'+
+
+                button("Open questionnaire","sheet",'class="primary"')+
+                button("Callback requested","end",'data-end="callbackDone"')+
+                button("Not interested","end",'data-end="decline"')+
+                button("Permission unclear","end",'data-end="permission"')+
+                button("Do not contact","end",'data-end="dnc"')+
+
+            '</div>'+
+
+            quick+
+
+        '</div>'+guards+'</div>';
+    }
+
+    const n=current();
+    const a=A();
+    const label=n.end||n.title;
+
+    return head(
+        label,
+        "Session record",
+        '<button data-action="new">New call</button>'
+    )+
+
+    '<div class="simple-wrap"><div class="card">'+
+
+        (
+            state.id==="closing"
+
+            ?script(
+                (
+                    done(a.availability)&&
+                    a.availability!==DONE
+                    ?available+"\n\n"
+                    :""
+                )+
+                (
+                    a.application==="Link sent"
+                    ?closing
+                    :"Thank you for your time, and have a wonderful day!"
+                )
+            )
+
+            :'<p>'+esc(label)+'</p>'
+        )+
+
+        (
+            state.id==="dnc"
+
+            ?'<div class="warn">Stop contact and update the official opt-out record immediately.</div>'
+
+            :state.id==="permission"
+
+                ?'<div class="warn">Verify permission before further contact.</div>'
+
+                :''
+        )+
+
+        (
+            state.id==="callbackDone"
+
+            ?'<label for="sessionNotes">Callback availability / notes</label>'+
+                '<textarea id="sessionNotes">'+
+                    esc(state.notes)+
+                '</textarea>'
+
+            :''
+        )+
+
+        '<div class="toolbar">'+
+
+            '<button data-action="back">Back</button>'+
+
+            '<button data-action="summary">Review / copy summary</button>'+
+
+            (
+                state.id==="noAnswer"
+                ?'<button class="primary" data-page="follow">Open follow-up center</button>'
+                :''
+            )+
+
+        '</div>'+
+
+    '</div>'+guards+'</div>';
+};
+
+// =============================================
+// RELEVANT-ONLY SUMMARY
+// =============================================
+
+summary=()=>{
+
+    const a=A();
+
+    const lines=[
+        "DSCR LEAD - LO HANDOFF",
+        "Customer: "+(state.name.trim()||"Not entered"),
+        "Disposition: "+(current().end||"In progress"),
+        "Loan officer: Warren Walborn"
+    ];
+
+    for(const [,title,ids] of sections(a)){
+
+        const vals=ids.filter(k=>done(a[k]));
+
+        if(vals.length){
+
+            lines.push(
+                "",
+                title,
+                ...vals.map(k=>Q[k].label+": "+a[k])
+            );
+        }
+    }
+
+    const deferred=active(a).filter(k=>a[k]===LATER);
+
+    if(deferred.length){
+
+        lines.push(
+            "",
+            "Deferred: "+deferred.map(k=>Q[k].label).join(", ")
+        );
+    }
+
+    if(state.notes.trim()){
+        lines.push("","Additional notes:",state.notes.trim());
+    }
+
+    if(state.contactLog.length){
+        lines.push("","Follow-up activity:",...state.contactLog);
+    }
+
+    if(state.id==="dnc"){
+        lines.push("","ACTION: Stop contact. Update official opt-out records.");
+    }
+
+    if(state.id==="permission"){
+        lines.push("","ACTION: Verify permission before further contact.");
+    }
+
+    return lines.join("\n");
+};
+
+// =============================================
+// QUESTION PROGRESS
+// =============================================
+
+function refresh(){
+
+    if(!$("sp-count")){
+        return;
+    }
+
+    const a=A();
+    const ids=active(a);
+    const n=ids.filter(k=>done(a[k])).length;
+    const up=next(a);
+
+    $("sp-count").textContent=
+        n+" / "+ids.length+" answered";
+
+    $("sp-bar").style.width=
+        (100*n/ids.length)+"%";
+
+    $("sp-label").textContent=
+
+        up
+        ?"Next: "+Q[up].label
+        :"No unanswered questions (deferred fields excluded).";
+
+    $("sp-next").disabled=!up;
+
+    for(const k of ids){
+
+        $("ss-"+k).textContent=
+
+            a[k]===LATER
+            ?"Deferred"
+
+            :done(a[k])
+
+                ?(
+                    a[k]===DONE
+                    ?"Covered"
+                    :"\u2713"
+                )
+
+                :"\u25CB";
+
+        $("sr-"+k).classList.toggle(
+            "answered",
+            done(a[k])
+        );
+    }
+}
+
+function redraw(){
+
+    const y=window.scrollY;
+
+    render();
+
+    window.scrollTo(0,y);
+}
+
+render=()=>{
+    oldRender();
+    refresh();
+};
+
+newCall=()=>{
+
+    oldNew();
+
+    if(state.id==="start"&&!state.simpleAnswers){
+        $("modalBody").textContent="";
+    }
+};
+
+guide=()=>
+    '<div class="notice"><strong>V2.0 Simple Mode</strong> uses only the short DSCR live script. The V1.0 reference and training material below are retained for internal study.</div>'+
+    oldGuide();
+
+// =============================================
+// INPUT AND DROPDOWN HANDLERS
+// =============================================
+
+document.addEventListener("input",e=>{
+
+    const t=e.target;
+    const k=t.dataset.svalue;
+
+    if(state.page!=="live"){
+        return;
+    }
+
+    if(k&&t.tagName==="INPUT"){
+
+        set(k,t.value.trim());
+
+        refresh();
+    }
+
+    if(t.id==="customerName"&&$("simple-opening")){
+
+        $("simple-opening").innerHTML=script(open);
+    }
+
+    if(t.id==="customerName"&&$("sp-count")){
+
+        for(const el of document.querySelectorAll("[data-personal]")){
+
+            el.textContent=personalize(el.dataset.personal);
+        }
+    }
+});
+
+document.addEventListener("change",e=>{
+
+    const k=e.target.dataset.svalue;
+
+    if(!k||e.target.tagName!=="SELECT"){
+        return;
+    }
+
+    const prev=A()[k]||"";
+
+    if(!set(k,e.target.value)){
+
+        e.target.value=prev;
+
+        return;
+    }
+
+    redraw();
+
+    const t=$("sf-"+k);
+
+    if(t){
+        t.focus({preventScroll:true});
+    }
+});
+
+// =============================================
+// NAVIGATION AND QUESTION CONTROLS
+// =============================================
+
+document.addEventListener("click",e=>{
+
+    const b=e.target.closest("button");
+
+    if(!b||b.disabled||!b.dataset.simple){
+        return;
+    }
+
+    const a=A();
+    const cmd=b.dataset.simple;
+    const k=b.dataset.key;
+
+    if(cmd==="open"){
+
+        jump("opening","Customer answered");
+
+        return;
+    }
+
+    if(cmd==="sheet"){
+
+        jump("discovery","Open questionnaire");
+
+        return;
+    }
+
+    if(cmd==="finish"){
+
+        jump("closing","Call completed");
+
+        return;
+    }
+
+    if(cmd==="end"){
+
+        jump(b.dataset.end,"Disposition selected");
+
+        return;
+    }
+
+    // Jump to an unanswered question without
+    // forcing completion of other questions.
+
+    if(cmd==="next"){
+
+        const t=$("sf-"+next(a));
+
+        if(t){
+
+            t.focus();
+
+            t.scrollIntoView({
+                block:"center"
+            });
+        }
+
+        return;
+    }
+
+    if(["covered","defer","clear"].includes(cmd)){
+
+        if(
+            done(a[k])&&
+            a[k]!==DONE&&
+            cmd!=="clear"&&
+            !confirm("Replace recorded answer?")
+        ){
+            return;
+        }
+
+        set(
+            k,
+            cmd==="covered"
+                ?DONE
+                :cmd==="defer"
+                    ?LATER
+                    :""
+        );
+
+        redraw();
+
+        return;
+    }
+
+    // Approved quick-response guide.
+    // Skip redundant property questions.
+
+    if(cmd.startsWith("reply")){
+
+        const i=Number(cmd.slice(5));
+
+        let s=replies[i][1];
+
+        if(i===0){
+
+            if(a.purpose==="Purchase"&&!a.found){
+
+                s+=" But first, have you found a property that you want to purchase?";
+            }
+
+            if(a.purpose==="Refinance"&&!a.refAddress){
+
+                s+=" What is the property address?";
+            }
+        }
+
+        showModal(
+            replies[i][0],
+            script(s)+
+            '<p class="hint">Continue with relevant unanswered qualifying questions.</p>'+
+            '<button data-action="close">Return to questionnaire</button>'
+        );
+    }
+});
+
+// =============================================
+// SIMPLE MODE STYLING
+// =============================================
+
+const css=document.createElement("style");
+
+css.textContent=`
+
+.simple-wrap{
+    max-width:840px;
+    margin:auto;
+    display:grid;
+    gap:16px;
+}
+
+.simple-wrap details{
+    margin-top:14px;
+}
+
+.simple-wrap details summary{
+    cursor:pointer;
+    font-weight:700;
+}
+
+.simple-read{
+    white-space:pre-wrap;
+}
+
+.simple-read p{
+    font-size:16px;
+    line-height:1.55;
+}
+
+.simple-progress{
+    position:sticky;
+    top:82px;
+    z-index:3;
+    padding:14px;
+}
+
+.simple-progress .sectionline{
+    margin-bottom:8px;
+}
+
+.simple-progress .hint{
+    margin:7px 0;
+}
+
+.simple-section h2{
+    font-size:19px;
+}
+
+.simple-row{
+    padding:12px 0;
+    border-top:1px solid var(--line);
+}
+
+.simple-row label{
+    display:block;
+    margin-bottom:7px;
+    font-weight:600;
+}
+
+.sq-state{
+    color:var(--muted);
+    margin-right:7px;
+    font-size:12px;
+}
+
+.answered .sq-state{
+    color:var(--teal);
+    font-weight:800;
+}
+
+.sq-actions{
+    margin-top:5px;
+    gap:5px;
+}
+
+.simple-quick button{
+    font-size:11px;
+    padding:5px 8px;
+}
+
+.simple-wrap .warn ul{
+    padding-left:18px;
+    margin:5px 0;
+}
+
+@media(max-width:820px){
+
+    .simple-progress{
+        top:0;
+    }
+
+    .simple-read{
+        padding:12px;
+    }
+}
+
+`;
+
+document.head.append(css);
+
+})();
 render();
 </script></body></html>
