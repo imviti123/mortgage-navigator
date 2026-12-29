@@ -1,0 +1,8 @@
+﻿*.bak
+*.backup
+*.log
+.env
+.env.*
+.vscode/
+node_modules/
+Mortgage-Navigator-V1.0.html
